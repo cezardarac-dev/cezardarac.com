@@ -1,0 +1,38 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+.contact-link-row .copy-btn {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.2s ease, transform 0.2s ease, background 0.3s, border-color 0.3s;
+}
+
+.contact-link-row:hover .copy-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.copy-btn.copied {
+  background: rgba(103, 164, 162, 0.15) !important;
+  border-color: rgba(103, 164, 162, 0.5) !important;
+}
+
+.contact-link-row .link-value {
+  color: #e0e0e0;
+  transition: color 0.3s;
+}
+
+.contact-link-row:hover .link-value {
+  color: #ffffff;
+}
+
+.contact-link-row .link-arrow {
+  color: #595959;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.contact-link-row:hover .link-arrow {
+  color: #67a4a2;
+  transform: translate(3px, -3px);
+}
